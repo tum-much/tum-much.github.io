@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- File overview: static landing page that hosts the issue leaderboard shell and bootstraps the client script -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <title>TUM Issues Radar</title>
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <h1>TUM Issues Radar</h1>
+        <p>
+          Aggregating
+          <a
+            href="https://github.com/tum-much/tum-much.github.io/issues"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub Issues</a
+          >
+          and ranking them by score (likes + comments) with automatic hourly refresh.
+        </p>
+        <button id="refresh-btn" type="button">Refresh now</button>
+        <p class="meta">Last updated: <span id="last-updated">--</span></p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="issues-section" aria-live="polite">
+        <ol id="issues-list" class="issues"></ol>
+        <div id="empty-state" class="empty hidden">No public issues for now.</div>
+        <div id="error-state" class="error hidden"></div>
+        <div id="loading-state" class="loading hidden">Loading...</div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          File your report on the
+          <a
+            href="https://github.com/tum-much/tum-much.github.io/issues/new"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub Issues page</a
+          >
+          and it will show up here automatically.
+        </p>
+      </div>
+    </footer>
+
+    <script src="./assets/app.js" type="module"></script>
+  </body>
+</html>
+
